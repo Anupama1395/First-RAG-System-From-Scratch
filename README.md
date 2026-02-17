@@ -1,4 +1,4 @@
-# First-RAG-System-From-Scratch
+
 # Build Your First RAG System from Scratch
 
 This project demonstrates how to build a Retrieval-Augmented Generation (RAG) system using:
